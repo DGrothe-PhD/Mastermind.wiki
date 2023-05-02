@@ -15,7 +15,7 @@ To do this, the user clicks on a letter field and selects the desired letter.
 To end a game or to start a new game, click anywhere in the open game window with the right mouse button and select the appropriate menu item from the context menu strip.
 
 ## Entering letters
-Letters can be entered on empty fields via the keyboard button.
+Letters can be entered on empty fields via the keyboard button or by typing F2.
 A screen keyboard is opened which accepts both clicks and typed keys or backspace.
 By this, all free fields are filled one by one from left to right.
 If a letter field has already been filled, it will be skipped.
