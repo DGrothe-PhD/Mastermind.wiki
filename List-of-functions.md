@@ -2,6 +2,7 @@
 | Key | Button | Function |
 | ------------- | ---------- | ------------- |
 | `F2`  | Keyboard button | Opens Mastermind's on-screen keyboard for typing letters  |
+| `F3`  | Context menu 'Get Tips' | Toggle *Get Tips* function |
 | `F4`  | Context menu 'Show statistics' | Show statistics  |
 | `#`   | `OK` button | Evaluate your guessing (only if all letters are set) |
 | `Return` | `Close` button | Close keyboard window |
